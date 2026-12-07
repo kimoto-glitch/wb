@@ -1,0 +1,21 @@
+/* 셀러 사진 갤러리 */
+:root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f1e8;color:#191811;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+    -webkit-text-size-adjust:100%}
+  header{padding:20px 18px 8px;max-width:820px;margin:0 auto}
+  .back{display:inline-block;font-size:13px;color:#6f6c5b;text-decoration:none;
+    border:1px solid #d9d4c4;border-radius:999px;padding:5px 11px;background:#fbf9f2}
+  .back:active{background:#efeade}
+  h1{font-size:20px;line-height:1.35;margin:14px 0 6px;letter-spacing:-.2px}
+  .meta{font-size:12.5px;color:#8a8674;margin:0 0 10px}
+  .note{font-size:14px;line-height:1.65;color:#413f34;margin:0;white-space:pre-line;
+    background:#fbf9f2;border:1px solid #e6e1d2;border-radius:12px;padding:12px 14px}
+  main{max-width:820px;margin:0 auto;padding:16px 18px 40px}
+  figure{margin:0 0 18px}
+  figure img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;
+    background:#fff;border:1px solid #e3ded0;border-radius:10px}
+  figcaption{font-size:11.5px;color:#9a9583;text-align:center;margin-top:7px}
+  footer{max-width:820px;margin:0 auto;padding:0 18px 34px;font-size:11.5px;color:#a8a390}
+  @media (min-width:900px){ figure img{max-width:760px} }
